@@ -2,7 +2,7 @@ fx_version 'cerulean'
 game 'gta5'
 lua54 'yes'
 
-name 'reluctant-elevators'
+name ''
 author 'Reluctant'
 description 'Simple config-driven elevators built on ox_lib'
 version '1.0.0'
