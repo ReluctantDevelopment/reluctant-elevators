@@ -54,9 +54,6 @@ Stand where you want to arrive, face the right way, run `/elevatorcoords` and pa
 
 The example elevators use MLO interiors. Replace them with your own buildings.
 
-## More scripts
-
-Find more scripts from the same developer on the Tebex store.
 
 ## License
 
